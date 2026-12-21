@@ -153,37 +153,36 @@ The release of genomic data, and analysis by non-public health entities, can sha
 
 Ensuring confidence in data is essential for maintaining trust, supporting sound decision-making, and enabling timely public health and scientific action. Confidence is achieved through deliberate quality assurance (QA) practices that balance accuracy, completeness, and transparency against the urgency of data release. Institutions must navigate trade-offs between rapid dissemination and rigorous validation, particularly in contexts involving emergent threats, limited reference materials, or high-impact outcomes.
 
-While the best practice is to release data as soon as possible after sequencing, delays in data release may be justified when additional scrutiny is required to meet quality standards aligned with the intended use of the data. These delays can be reduced by establishing clear standards, protocols, and validated workflows for common or anticipated data types in advance. Formal QA validation—often requiring empirical measures of precision and accuracy—is frequently mandated prior to release, but familiarity with institutional quality management systems and proactive workflow validation can significantly streamline this process.
+For routine work, this concern is largely addressed already: genomic data should be generated, reviewed, and released under the same quality management system, validated workflows, and QA practices that govern the laboratory’s other testing. The concern arises mainly when a laboratory sequences a newly emerged or unfamiliar pathogen before its workflows have been validated for that pathogen. Validation takes time, and the well-characterized specimens or isolates needed to perform it may not yet exist. In these situations, releasing data before validation is complete has precedent and can be justified by the public health value of early data. WHO’s guiding principles allow lower-quality data to be shared in emergencies, provided it is clearly marked as preliminary.[^who2022-p3-qc] Much of the delay can also be avoided by preparing in advance: documenting agency QA standards, training laboratory and QA staff on those standards and on sequencing-specific quality metrics, and validating workflows for anticipated pathogens before they are needed.
 
-- **Data released without sufficient QA could be incorrect.** Inaccurate or incomplete data can lead the public or organizations to make inaccurate conclusions or poor decisions. Before release all data should be certified as adhering to internal quality standards and protocols. In some cases, this could delay the release of data. Depending on the magnitude of the public health impact caused by sharing data, it may be appropriate to deviate from standard protocols after discussion with quality personnel.
+- **Data released before a workflow is validated could be incorrect.** Inaccurate or incomplete data can lead the public or other organizations to inaccurate conclusions or poor decisions. Without a validated workflow, a laboratory must decide how much certainty to trade for speed. The strategies below run from slowest to fastest.
 > {: .mitigation } 
-  > > Ensure staff are trained and familiar with QA standards so they can respond to emergency situations efficiently.
+  > > Fully validate the sequencing and analysis workflow for the new pathogen before sequencing and releasing data from the first real specimens.
   > >
   > > {: .cost }
-  > > > Training time for staff to learn and maintain familiarity with QA standards.
+  > > > Slowest option. Validation takes time, so no data are available during the earliest, and often most informative, phase of an outbreak.
   > >
   > > {: .prevalence} 
-  > > > Very common in labs performing laboratory developed tests. It is also generally good practice to build and maintain an understanding of QA standards and principles among staff developing or implementing new tests.
+  > > > Standard practice for routine testing, but often not feasible early in an emergency.
 > 
 > {: .mitigation } 
-  > > Ensure that agency QA standards are well documented so that staff can be trained on those standards.
+  > > Sequence early specimens in parallel with a trusted partner or reference laboratory that has a validated workflow (e.g., confirmation testing by CDC or another public health laboratory), and release data that both laboratories agree on until your own validation is complete.
   > >
   > > {: .cost }
-  > > > Time to develop and formalize QA standards.
-  > >
-  > > {: .prevalence} 
-  > > > Standard practice in regulated environments.
-
-- **Established QA standards cannot be met due to lack of reference materials**. Timely assessment of data quality can be challenging when there are limited or no standard reference materials that can be used for comparison. This is often the case when attempting to release data from a rare, emergent, or novel disease.
-> {: .mitigation } 
-  > > Compare the results from multiple independent methods performed internally or by one or more external institutions (e.g., confirmation testing by CDC).
-  > >
-  > > {: .cost }
-  > > > Time to identify and implement orthogonal methods or coordinate with external institutions.
+  > > > Time to coordinate with external institutions and transfer specimens or data. Depends on the partner’s capacity, which may be limited during an emergency.
   > >
   > > {: .prevalence} 
   > > > Very common during development in the absence of reference material.
-- **Perceived data quality could change as new data emerges.** In developing situations, the perceived quality of data may change as new information becomes available.
+> 
+> {: .mitigation } 
+  > > Apply best-practice quality control (for example, minimum read depth and genome coverage, and review of unexpected mutations or frameshifts) to produce draft data, and release it promptly, clearly labeled as preliminary (for example, “preliminary/not fully quality controlled”) and subject to revision or withdrawal once the laboratory’s workflow has been validated. Some data-sharing platforms can store data with quality-control annotations so that users can filter it.[^who2025-s2-6-qc]
+  > >
+  > > {: .cost }
+  > > > Fastest option, but draft data may later need to be revised or withdrawn. Requires a plan for labeling, tracking, and updating preliminary records, and for communicating changes (see below).
+  > >
+  > > {: .prevalence} 
+  > > > Less common; has precedent in emergencies involving newly emerged pathogens.
+- **Perceived data quality could change as new data emerges.** In developing situations, the perceived quality of data may change as new information becomes available. This is especially likely for data released as preliminary under the fastest strategy above.
 > 
 > {: .mitigation } 
   > > Ongoing communication with stakeholders is critical not only for newly generated data, but also for previously communicated data and findings.
@@ -195,7 +194,7 @@ While the best practice is to release data as soon as possible after sequencing,
   > > > Common.
 > 
 > {: .mitigation } 
-  > > Be prepared to update publicly shared data and have a plan to announce any updates to stakeholders.
+  > > Be prepared to update publicly shared data and have a plan to announce any updates to stakeholders. Updates might include replacing a consensus sequence after re-sequencing or re-analysis with a validated workflow, correcting metadata, or withdrawing records that do not hold up after validation.
   > >
   > > {: .cost }
   > > > Time to prepare new messaging and to update data.
@@ -282,5 +281,9 @@ Implementing the procedural and technical systems required for efficient, risk-a
 [^who2022-p5-6]: [WHO guiding principles for pathogen genome data sharing](https://www.who.int/publications/i/item/9789240061743). Geneva: World Health Organization; 2022. Principles 5, “Timeliness,” and 6, “Acknowledgement and intellectual credit,” p. 3.
 
 [^who2022-p8]: [WHO guiding principles for pathogen genome data sharing](https://www.who.int/publications/i/item/9789240061743). Geneva: World Health Organization; 2022. Principle 8, “As open as possible and as closed as necessary,” p. 4.
+
+[^who2022-p3-qc]: [WHO guiding principles for pathogen genome data sharing](https://www.who.int/publications/i/item/9789240061743). Geneva: World Health Organization; 2022. Principle 3, “High-quality, reproducible data,” p. 3.
+
+[^who2025-s2-6-qc]: [Attributes and principles of genomic data-sharing platforms supporting surveillance of pathogens with epidemic and pandemic potential](https://pandemichub.who.int/publications/attributes-and-principles-of-genomic-data-sharing-platforms-supporting-surveillance-of-pathogens-with-epidemic-and-pandemic-potential). Geneva: World Health Organization; 2025. Section 2.6, “Data curation,” p. 10.
 
 
