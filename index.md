@@ -10,7 +10,7 @@ layout: minimal
 
 ### Purpose
 
-Public data sharing is a cornerstone of modern infectious disease genomic epidemiology. At the same time, it is critical to protect the health data of individuals and maintain the reputations of public health agencies as reliable sources of information. When onboarding a new sequencing project, agencies must determine which data should be openly shared and which should be withheld to balance the benefits and risks of open data sharing. The purpose of this document is to facilitate internal discussions around public release of pathogen genomic data in public health agencies.
+Public data sharing is a cornerstone of modern infectious disease genomic epidemiology. At the same time, it is critical to protect the health data of individuals and maintain the reputations of public health agencies as reliable sources of information. The purpose of this document is to facilitate internal discussions around public release of pathogen genomic data in public health agencies.
 
 ### Usage
 
@@ -34,15 +34,15 @@ There is no one-size-fits-all plan for sharing pathogen genomic data. The techni
 
 To protect individual privacy, data submitters must ensure that no information provided to public databases can lead to identification of a specific person. This includes removing directly identifying information (e.g. names) as well as metadata or genomic data that could enable identification through indirect means. Appropriate data handling depends on many factors, including pathogen characteristics, host population, sampling methods, sequencing techniques, and the data format intended for submission.
 
-- **Organism and population characteristics can allow reidentification of an individual through sequence metadata:** In highly rare pathogens or sparsely populated geographic regions, data including collection date, facility, state, or age are more identifying than for common pathogens or densely populated areas. These sequence metadata should be considered carefully prior to sharing. It is important to remember that as metadata provided with sequencing data is reduced, the public health utility of the sequence data is also reduced. Some metadata (for example sample collection dates) are extremely important and should not be obscured or withheld without good reason.
+- **Organism and population characteristics can allow reidentification of an individual through sequence metadata:** In highly rare pathogens or sparsely populated geographic regions, data including sequenced specimen collection date, patient facility, patient state of residence, or patient age are more identifying than for common pathogens or densely populated areas. These metadata should be considered carefully prior to sharing, though it is important to remember that as metadata provided with sequencing data are reduced, the public health utility of the sequence data is also reduced. Some metadata (for example, date a specimen was collected) are extremely important and should not be obscured or withheld without good reason.
 > {: .mitigation } 
-  > > Reduce detail of identifying metadata fields in cases where that data is likely to be identifying (ex. submit collection location to state level instead of county level for sparsely populated counties.)
+  > > Reduce detail of identifying metadata fields in cases where that data is likely to be identifying (ex. submit collection location at state level instead of county level for sparsely populated counties; bin patient age into 5- or 10-year groups.)
   > >
   > > {: .cost }
   > > > This strategy reduces the resolution available for future investigations which can make some genomic epidemiology techniques less effective or impossible.
   > >
   > > {: .prevalence} 
-  > > > Varies by metadata type, common for geographic information.
+  > > > Varies by metadata type, but providing less granular information is common when releasing geographic information about where a specimen was collected and age of the person whom the specimen was collected from.
 >
 > {: .mitigation } 
   > > Withhold metadata fields in cases where that data is likely to be identifying and there is a **substantial** risk to the organization submitting the data or the individual the data was generated from. In these cases, best practice is to indicate that the data was collected but not shared publicly by using a term like “Not Given” or “Withheld”.
@@ -58,7 +58,7 @@ To protect individual privacy, data submitters must ensure that no information p
   > > Use methods (like isolating or enriching for the target pathogen) which minimize off-target sequencing of human material.
   > >
   > > {: .cost }
-  > > > These methods often introduce bias in what is sequenced and often do not completely eliminate human genomic data.
+  > > > These methods can introduce bias in what is sequenced and, in some cases, do not completely eliminate off-target sequencing of human genomic material.
   > >
   > > {: .prevalence} 
   > > > Very common when sequencing directly from clinical specimens without an isolation step (ex. targeted tiled amplicon sequencing of a virus from a nasal swab).
@@ -112,7 +112,7 @@ The release of genomic data, and analysis by non-public health entities, can sha
   > >
   > > {: .prevalence} 
   > > > Varies by project and setting.
-- **Sequence data released publicly without messaging may not be interpreted correctly.** During an infectious disease outbreak investigation, sequencing data is just one of the many types of laboratory and epidemiological data collected by a public health agency. It’s not unreasonable to expect that an external observer looking only at the publicly shared sequence data could unintentionally (or intentionally in the case of a bad actor) come to an incorrect conclusion.
+- **Sequence data released publicly without messaging may not be interpreted correctly.** During an infectious disease outbreak investigation, sequencing data is just one of the many types of laboratory and epidemiological data collected by a public health agency. It’s possible that an external observer looking only at the publicly shared sequence data, without additional epidemiological context, could unintentionally (or intentionally in the case of a bad actor) come to an incorrect conclusion.
 > {: .mitigation } 
   > > Build internal genomic analysis capacity so that results and interpretation can be shared in tandem quickly after data generation. While rapid data release is a significant public service, communicating findings from analysis of those data is usually more useful and can build trust that information is being shared as it is learned.
   > >
@@ -124,7 +124,7 @@ The release of genomic data, and analysis by non-public health entities, can sha
 
 - **Agencies sharing data in real-time risk being “scooped” on their publications by external groups analyzing data.** While this is a more common concern for academic laboratories, public health agencies may hesitate to release genomic data due to concerns that outside groups may analyze the data before the data generators and publish their findings without crediting and including data generators at the public health agency.
 > {: .mitigation } 
-  > > Use a resource like* [*Pathoplexus*](https://pathoplexus.org/) *for real-time data submission allowing the public to access the data with stricter usage conditions for a limited period until data is released more permissively on a resource like NCBI.
+  > > Use a resource like [*Pathoplexus*](https://pathoplexus.org/) for real-time data submission allowing the public to access the data with stricter usage conditions for a limited period until data is released more permissively on a resource like NCBI.
   > >
   > > {: .cost }
   > > > Setup time for a new submission pathway.
@@ -210,9 +210,9 @@ In addition to institutional factors that must be considered before public data 
 
 Outside of the legal, logistical, and institutional barriers that might hinder an organization from submitting data to a public repository, there can also be technical and logistical barriers to completing the steps required for data sharing. To properly release data, an organization must know what resource they want to use to share data, how data is organized on that resource, and how to format their existing data to be compatible with the resource. Additionally, there can be a learning curve for new users when beginning to sort, filter, and wrangle data into a format which is acceptable for submission to a public repository, and they may not be aware of existing tools and resources to help with that challenge.
 
-PGCOE Response Base Working Group has created [a website to address the most common technical hurdles](https://pgcoe.github.io/NCBI-upload-companion/) to sharing sequencing data publicly on NCBI. Organizations are strongly encouraged to use this resource in addition to NCBI’s first party documentation to address technical hurdles encountered during data submission.
+The PGCOE Network has published [a website to address the most common technical hurdles](https://pgcoe.github.io/NCBI-upload-companion/) to sharing sequencing data publicly on NCBI. Organizations are strongly encouraged to use this resource in addition to NCBI’s first party documentation to address technical hurdles encountered during data submission.
 
-- **Staff are not familiar with data submission process.** Public data sharing repositories like [NCBI](https://www.ncbi.nlm.nih.gov/) and [Pathoplexus](https://pathoplexus.org/) manage users and store data in structures that are not necessarily intuitive to new users. This often slows adoption of these resources by new submitters.
+- **Staff are not familiar with the data submission process.** Public data sharing repositories like [NCBI](https://www.ncbi.nlm.nih.gov/) and [Pathoplexus](https://pathoplexus.org/) manage users and store data in structures that are not necessarily intuitive to new users. This often slows adoption of these resources by new submitters.
 > {: .mitigation } 
   > > Ensure staff are trained and familiar with repositories’ structure and upload procedure so they can respond to emergency situations effectively.
   > >
@@ -223,7 +223,7 @@ PGCOE Response Base Working Group has created [a website to address the most com
   > > > Very rare.
 > 
 > {: .mitigation } 
-  > > Utilize existing tools to make data upload easier (ex.* [*SeqSender*](https://github.com/CDCgov/seqsender)*,* [*TOSTADAS*](https://github.com/CDCgov/tostadas)*, etc.)
+  > > Utilize existing tools to make data upload easier (ex. [*SeqSender*](https://github.com/CDCgov/seqsender), [*TOSTADAS*](https://github.com/CDCgov/tostadas), etc.)
   > >
   > > {: .cost }
   > > > Upfront cost in time to learn and implement another piece of software (this is offset over time).
