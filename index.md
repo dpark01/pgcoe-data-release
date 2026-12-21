@@ -21,13 +21,21 @@ Two WHO documents are particularly relevant:
 
 The WHO principles are intentionally global and high-level: they indicate which way to lean, but not where to draw the line for a particular agency or project. This guide focuses on that practical question for U.S. public health agencies, that is, what “as closed as necessary” means in practice. Where a WHO principle speaks directly to one of the concerns below, we note it.
 
-### Usage
+### Scope and key terms
 
-Public health agencies should start by assuming all data will be made public and then apply mitigation strategies and/or withhold data as valid concerns with sharing are identified. This framing ensures that the richest possible data is shared with the public. For example, an agency would choose to withhold the specific birth date of a sampled individual (which they have determined to be too identifying to release) and instead supply the age of that individual (which is harder to trace back to one person).
+Some data should never be released publicly, such as names, dates of birth, street addresses, and other direct identifiers. Other data carry little or no privacy or reputational risk and can be shared routinely. This guide is a decision-support tool for the data in between: it describes common concerns about public release, how those concerns arise, and mitigation strategies that allow agencies to share as much as they responsibly can.
+
+The following terms are used throughout:
+
+- **Pathogen genomic data:** sequence data from the pathogen, such as consensus (assembled) genomes, raw sequencing reads, and metagenomic data.
+- **Metadata** (also called contextual data): information needed to interpret the genomic data, such as when and where a specimen was collected, the specimen source and host, how specimens were selected for sequencing, and the laboratory and bioinformatic methods used.
+- **Patient or case data:** clinical and epidemiological information about the person from whom a specimen was collected. Sensitive clinical data are not shared publicly; selected attributes (for example, an age group) may be shared as metadata when they add public health value and are not identifying.
+
+Unless otherwise noted, “data” in this guide means pathogen genomic data together with its associated metadata.
 
 ### Why share data publicly?
 
-Analysis of pathogen genomic data to support surveillance and outbreak response benefits greatly from accessing publicly available sequence data. When an agency is able to contextualize their data with data collected from other jurisdictions, they are better able to understand how outbreaks originated, how infectious disease transmission might be connected across jurisdictions, and how what they’re seeing compares to other areas of the United States. Open data sharing by public health agencies ensures that they give back to the community and system that they benefit from.
+Genomic surveillance and outbreak response depend on analyzing an agency’s own sequences alongside sequences from other jurisdictions, which is only possible when agencies share their data publicly. With that context, an agency is better able to understand how outbreaks originated, how infectious disease transmission might be connected across jurisdictions, and how what it is seeing compares to other areas of the United States and the world. Metadata matter as much as the sequences themselves: without knowing when and where a specimen was collected, a genome cannot be placed in its epidemiological context. Open data sharing by public health agencies ensures that they give back to the community and system that they benefit from.
 
 There is no one-size-fits-all plan for sharing pathogen genomic data. The technical methods being used, pathogen being examined, geographic and demographic populations the pathogen infects, and severity of the outbreak all factor into risk-reward calculations when determining what data to release, when to release it, and the level of detail to include. For this reason, rather than providing a checklist of data to share, we have outlined five common concerns, particular ways those concerns manifest, and commonly accepted mitigation strategies (where applicable).
 
