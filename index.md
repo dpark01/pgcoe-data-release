@@ -211,7 +211,7 @@ In addition to institutional factors that must be considered before public data 
   > > When applying for funding, make sure the data sharing requirements are compatible with your agency policies, goals, and mission.
   > >
   > > {: .cost }
-  > > > None.
+  > > > Most federal funding mandates very permissive public data sharing, so pursuing only funding without such requirements would substantially limit funding opportunities.
   > >
   > > {: .prevalence} 
   > > > Common.
