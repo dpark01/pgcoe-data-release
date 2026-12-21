@@ -81,7 +81,7 @@ To protect individual privacy, data submitters must ensure that no information p
   > > > Very common when sequencing directly from clinical specimens without an isolation step (ex. targeted tiled amplicon sequencing of a virus from a nasal swab).
 > 
 > {: .mitigation } 
-  > > Apply in-silico dehosting software to data before public sharing.
+  > > Apply in-silico dehosting software to data before public sharing. WHO recommends removing human reads from raw sequence data before submission or public release, and treats this as the submitter’s responsibility. Public repositories generally do not require it, though some offer tools to help: for example, NCBI recommends that submitters run its [Human Read Removal Tool](https://github.com/ncbi/sra-human-scrubber) before uploading reads to the Sequence Read Archive (SRA). In practice, the requirement to remove human reads usually comes from the submitting agency’s own legal or privacy office.
   > >
   > > {: .cost }
   > > > Dehosting software is not perfect; it may leave small amounts of human genomic data and may remove small amounts of pathogen data from the dataset.
