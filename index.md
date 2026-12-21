@@ -141,13 +141,13 @@ The release of genomic data, and analysis by non-public health entities, can sha
 
 - **Agencies sharing data in real-time risk being “scooped” on their publications by external groups analyzing data.** While this is a more common concern for academic laboratories, public health agencies may hesitate to release genomic data due to concerns that outside groups may analyze the data before the data generators and publish their findings without crediting and including data generators at the public health agency. WHO’s guiding principles address this tension directly: sharing should not be held back while a manuscript is prepared, but submitters should not have to give up their rights to the data before publication, and those who use shared data are expected to credit the laboratories that generated it and invite them to take part in the research.[^who2022-p5-6]
 > {: .mitigation } 
-  > > Use a resource like [*Pathoplexus*](https://pathoplexus.org/) for real-time data submission allowing the public to access the data with stricter usage conditions for a limited period until data is released more permissively on a resource like NCBI.
+  > > Use a public access pathogen genomic data sharing repository with terms of data use, like [*Pathoplexus*](https://pathoplexus.org/), for real-time data submission allowing the public to access the data with stricter usage conditions for a limited period until data is released more permissively on a resource like NCBI.
   > >
   > > {: .cost }
   > > > Setup time for a new submission pathway. Pathoplexus supports a defined list of pathogens; the list grows over time but does not cover every organism.
   > >
   > > {: .prevalence} 
-  > > > Somewhat common, though not preferred compared to submitting to a more open repository.
+  > > > Somewhat common for species supported by such repositories.
 
 ## Concern 3: Inaccurate or misleading data could be released.
 
