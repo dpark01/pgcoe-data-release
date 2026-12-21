@@ -258,7 +258,7 @@ The PGCOE Network has published [a website to address the most common technical 
   > > > Very common for frequent data submitters, less common in agencies with lower throughput.
 > 
 > {: .mitigation } 
-  > > Foster consistency in how data is stored and formatted within the organization.
+  > > Foster consistency in how data is stored and formatted within the organization, and adopt established community standards where they exist, such as the INSDC Pathogen Data Object Model for structuring submissions[^timme2023] and the [PHA4GE contextual data specifications](https://pha4ge.org/data-structures/) for metadata fields and vocabularies (for example, the SARS-CoV-2, mpox, and pathogen-agnostic specifications).[^pha4ge-sc2] Community standards make data easier to combine with other submitters’ data, clarify which metadata (and at what resolution) are worth recording even when they are not shared, provide consistent vocabularies, and allow agencies to reuse tools built by others.
   > >
   > > {: .cost }
   > > > Time spent convincing staff that consistency is worthwhile. Infrastructure costs for more complex data storage systems.
@@ -289,6 +289,10 @@ Implementing the procedural and technical systems required for efficient, risk-a
 [^who2022-scope]: [WHO guiding principles for pathogen genome data sharing](https://www.who.int/publications/i/item/9789240061743). Geneva: World Health Organization; 2022. “Scope and purpose,” p. 1.
 
 [^who2025-s2-4]: [Attributes and principles of genomic data-sharing platforms supporting surveillance of pathogens with epidemic and pandemic potential](https://pandemichub.who.int/publications/attributes-and-principles-of-genomic-data-sharing-platforms-supporting-surveillance-of-pathogens-with-epidemic-and-pandemic-potential). Geneva: World Health Organization; 2025. Section 2.4, “Data scope,” p. 8.
+
+[^timme2023]: Timme RE, Karsch-Mizrachi I, Waheed Z, et al. Putting everything in its place: using the INSDC compliant Pathogen Data Object Model to better structure genomic data submitted for public health applications. *Microbial Genomics*. 2023;9(12):001145. [doi:10.1099/mgen.0.001145](https://doi.org/10.1099/mgen.0.001145)
+
+[^pha4ge-sc2]: Griffiths EJ, Timme RE, Mendes CI, et al. Future-proofing and maximizing the utility of metadata: the PHA4GE SARS-CoV-2 contextual data specification package. *GigaScience*. 2022;11:giac003. [doi:10.1093/gigascience/giac003](https://doi.org/10.1093/gigascience/giac003)
 
 [^who2022-p8]: [WHO guiding principles for pathogen genome data sharing](https://www.who.int/publications/i/item/9789240061743). Geneva: World Health Organization; 2022. Principle 8, “As open as possible and as closed as necessary,” p. 4.
 
